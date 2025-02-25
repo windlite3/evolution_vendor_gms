@@ -25,58 +25,58 @@ endif
 
 # product/app
 PRODUCT_PACKAGES += \
-    CalculatorGooglePrebuilt_85005407 \
+    CalculatorGooglePrebuilt \
     CalendarGooglePrebuilt \
     CarrierMetrics \
     Chrome \
     Chrome-Stub \
-    DevicePolicyPrebuilt-v10052480 \
+    DevicePolicyPrebuilt \
     GoogleContacts \
     GoogleTTS \
     LatinIMEGooglePrebuilt \
     LocationHistoryPrebuilt \
-    MarkupGoogle_v2 \
+    MarkupGoogle \
     NgaResources \
     Photos \
     PixelThemesStub \
     PixelThemesStub2022_and_newer \
     PixelWallpapers2024 \
-    PrebuiltDeskClockGoogle_76004981 \
+    PrebuiltDeskClockGoogle \
     PrebuiltGoogleAdservicesTvp \
     PrebuiltGoogleTelemetryTvp \
-    SoundAmplifierPrebuilt_v4.7.638126989 \
-    SoundPickerPrebuilt_31000232 \
-    SwitchAccessPrebuilt_1.15.0.629986523 \
+    SoundAmplifierPrebuilt \
+    SoundPickerPrebuilt \
+    SwitchAccessPrebuilt \
     TrichromeLibrary \
     TrichromeLibrary-Stub \
     Tycho \
     VoiceAccessPrebuilt \
-    WallpaperEmojiPrebuilt-v2804 \
+    WallpaperEmojiPrebuilt \
     WebViewGoogle \
     WebViewGoogle-Stub \
-    arcore-1.42 \
+    arcore \
     talkback
 
 # product/priv-app
 ifneq ($(filter sailfish marlin walleye taimen blueline crosshatch sargo bonito flame coral sunfish bramble redfin barbet oriole raven bluejay panther cheetah lynx tangorpro felix shiba husky akita tokay caiman komodo comet frankel blazer mustang, $(LINEAGE_BUILD)),)
 PRODUCT_PACKAGES += \
-    SCONE-v37764
+    SCONE
 endif
 
 ifneq ($(filter flame coral redfin oriole raven panther cheetah lynx felix shiba husky akita tokay caiman komodo frankel blazer mustang, $(LINEAGE_BUILD)),)
 PRODUCT_PACKAGES += \
-    DreamlinerDreamsPrebuilt_100894 \
-    DreamlinerPrebuilt_22000020 \
+    DreamlinerDreamsPrebuilt \
+    DreamlinerPrebuilt \
     DreamlinerUpdater
 endif
 
 ifneq ($(filter husky akita tokay caiman komodo frankel blazer mustang, $(LINEAGE_BUILD)),)
 PRODUCT_PACKAGES += \
-    HealthIntelligencePrebuilt-1762
+    HealthIntelligencePrebuilt
 endif
 
 PRODUCT_PACKAGES += \
-    AICorePrebuilt-aicore_20240509.01_RC02 \
+    AICorePrebuilt \
     AiWallpapers \
     AmbientStreaming \
     AndroidAutoStubPrebuilt \
@@ -85,30 +85,30 @@ PRODUCT_PACKAGES += \
     CbrsNetworkMonitor \
     ConfigUpdater \
     CreativeAssistant \
-    DeviceIntelligenceNetworkPrebuilt-U.32_V.7_playstore_astrea_20240725.00_RC01 \
+    DeviceIntelligenceNetworkPrebuilt \
     FilesPrebuilt \
     GoogleDialer \
     GoogleOneTimeInitializer \
-    GoogleRestorePrebuilt-v603273 \
+    GoogleRestorePrebuilt \
     KidsSupervisionStub \
     MaestroPrebuilt \
     OdadPrebuilt \
     PartnerSetupPrebuilt \
     Phonesky \
     PixelAIPrebuilt \
-    PixelLiveWallpaperPrebuilt-25000013 \
+    PixelLiveWallpaperPrebuilt \
     PixelSupportPrebuilt \
     PrebuiltBugle \
-    RecorderPrebuilt_630544637 \
+    RecorderPrebuilt \
     SafetyHubSuwPrebuilt \
-    ScribePrebuilt_v7.0.633113815 \
+    ScribePrebuilt \
     SearchSelectorPrebuilt \
     SettingsIntelligenceGooglePrebuilt \
     SetupWizardPrebuilt \
     TurboPrebuilt \
     Velvet \
     WallpaperEffect \
-    WeatherPixelPrebuilt_24D1 \
+    WeatherPixelPrebuilt \
     WellbeingPrebuilt
 
 # system/app
@@ -148,14 +148,14 @@ PRODUCT_PACKAGES += \
 # PrebuiltGmsCore
 PRODUCT_PACKAGES += \
     PrebuiltGmsCoreVic \
-    PrebuiltGmsCoreVic_AdsDynamite.uncompressed \
-    PrebuiltGmsCoreVic_CronetDynamite.uncompressed \
-    PrebuiltGmsCoreVic_DynamiteLoader.uncompressed \
-    PrebuiltGmsCoreVic_DynamiteModulesA.uncompressed  \
-    PrebuiltGmsCoreVic_DynamiteModulesC.uncompressed  \
-    PrebuiltGmsCoreVic_GoogleCertificates.uncompressed  \
-    PrebuiltGmsCoreVic_MapsDynamite.uncompressed  \
-    PrebuiltGmsCoreVic_MeasurementDynamite.uncompressed  \
+    PrebuiltGmsCoreVic_AdsDynamite \
+    PrebuiltGmsCoreVic_CronetDynamite \
+    PrebuiltGmsCoreVic_DynamiteLoader \
+    PrebuiltGmsCoreVic_DynamiteModulesA \
+    PrebuiltGmsCoreVic_DynamiteModulesC \
+    PrebuiltGmsCoreVic_GoogleCertificates \
+    PrebuiltGmsCoreVic_MapsDynamite \
+    PrebuiltGmsCoreVic_MeasurementDynamite \
     AndroidPlatformServices \
     MlkitBarcodeUIPrebuilt \
     VisionBarcodePrebuilt
@@ -198,4 +198,3 @@ endif
 $(call inherit-product, vendor/gms/product/blobs/product_blobs.mk)
 $(call inherit-product, vendor/gms/system/blobs/system_blobs.mk)
 $(call inherit-product, vendor/gms/system_ext/blobs/system-ext_blobs.mk)
-

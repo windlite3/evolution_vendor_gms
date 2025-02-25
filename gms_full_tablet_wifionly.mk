@@ -25,40 +25,40 @@ endif
 
 # product/app
 PRODUCT_PACKAGES += \
-    CalculatorGooglePrebuilt_85005407 \
+    CalculatorGooglePrebuilt \
     CalendarGooglePrebuilt \
     CarrierMetrics \
     Chrome \
     Chrome-Stub \
-    DevicePolicyPrebuilt-v10052480 \
+    DevicePolicyPrebuilt \
     GoogleContacts \
     GoogleTTS \
     LatinIMEGooglePrebuilt \
     LocationHistoryPrebuilt \
-    MarkupGoogle_v2 \
+    MarkupGoogle \
     NgaResources \
     Photos \
     PixelThemesStub \
     PixelThemesStub2022_and_newer \
     PixelWallpapers2024 \
-    PrebuiltDeskClockGoogle_76004981 \
+    PrebuiltDeskClockGoogle \
     PrebuiltGoogleAdservicesTvp \
     PrebuiltGoogleTelemetryTvp \
-    SoundAmplifierPrebuilt_v4.7.638126989 \
-    SoundPickerPrebuilt_31000232 \
-    SwitchAccessPrebuilt_1.15.0.629986523 \
+    SoundAmplifierPrebuilt \
+    SoundPickerPrebuilt \
+    SwitchAccessPrebuilt \
     TrichromeLibrary \
     TrichromeLibrary-Stub \
     VoiceAccessPrebuilt \
-    WallpaperEmojiPrebuilt-v2804 \
+    WallpaperEmojiPrebuilt \
     WebViewGoogle \
     WebViewGoogle-Stub \
-    arcore-1.42 \
+    arcore \
     talkback
 
 # product/priv-app
 PRODUCT_PACKAGES += \
-    AICorePrebuilt-aicore_20240509.01_RC02 \
+    AICorePrebuilt \
     AiWallpapers \
     AmbientStreaming \
     BetterBugStub \
@@ -66,35 +66,36 @@ PRODUCT_PACKAGES += \
     CbrsNetworkMonitor \
     ConfigUpdater \
     CreativeAssistant \
-    DeviceIntelligenceNetworkPrebuilt-U.32_V.7_playstore_astrea_20240725.00_RC01 \
+    DeviceIntelligenceNetworkPrebuilt \
+    DevicePersonalizationPrebuiltPixel2024-aiai_20240329.00_RC16 \
     FilesPrebuilt \
     GoogleOneTimeInitializer \
-    GoogleRestorePrebuilt-v603273 \
+    GoogleRestorePrebuilt \
     KidsSupervisionStub \
     MaestroPrebuilt \
     OdadPrebuilt \
     PartnerSetupPrebuilt \
     Phonesky \
     PixelAIPrebuilt \
-    PixelLiveWallpaperPrebuilt-25000013 \
+    PixelLiveWallpaperPrebuilt \
     PixelSupportPrebuilt \
     PrebuiltBugle \
-    RecorderPrebuilt_630544637 \
+    RecorderPrebuilt \
     SafetyHubSuwPrebuilt \
-    ScribePrebuilt_v7.0.633113815 \
+    ScribePrebuilt \
     SearchSelectorPrebuilt \
     SettingsIntelligenceGooglePrebuilt \
     SetupWizardPrebuilt \
     TurboPrebuilt \
     Velvet \
     WallpaperEffect \
-    WeatherPixelPrebuilt_24D1 \
+    WeatherPixelPrebuilt \
     WellbeingPrebuilt
 
 # product/priv-app
 ifneq ($(filter sailfish marlin walleye taimen blueline crosshatch sargo bonito flame coral sunfish bramble redfin barbet oriole raven bluejay panther cheetah lynx tangorpro felix shiba husky akita tokay caiman komodo comet frankel blazer mustang, $(LINEAGE_BUILD)),)
 PRODUCT_PACKAGES += \
-    SCONE-v37764
+    SCONE
 endif
 
 # system/app
@@ -135,36 +136,17 @@ endif
 # PrebuiltGmsCore
 PRODUCT_PACKAGES += \
     PrebuiltGmsCoreVic \
-    PrebuiltGmsCoreVic_AdsDynamite.uncompressed \
-    PrebuiltGmsCoreVic_CronetDynamite.uncompressed \
-    PrebuiltGmsCoreVic_DynamiteLoader.uncompressed \
-    PrebuiltGmsCoreVic_DynamiteModulesA.uncompressed  \
-    PrebuiltGmsCoreVic_DynamiteModulesC.uncompressed  \
-    PrebuiltGmsCoreVic_GoogleCertificates.uncompressed  \
-    PrebuiltGmsCoreVic_MapsDynamite.uncompressed  \
-    PrebuiltGmsCoreVic_MeasurementDynamite.uncompressed  \
+    PrebuiltGmsCoreVic_AdsDynamite \
+    PrebuiltGmsCoreVic_CronetDynamite \
+    PrebuiltGmsCoreVic_DynamiteLoader \
+    PrebuiltGmsCoreVic_DynamiteModulesA \
+    PrebuiltGmsCoreVic_DynamiteModulesC \
+    PrebuiltGmsCoreVic_GoogleCertificates \
+    PrebuiltGmsCoreVic_MapsDynamite \
+    PrebuiltGmsCoreVic_MeasurementDynamite \
     AndroidPlatformServices \
     MlkitBarcodeUIPrebuilt \
     VisionBarcodePrebuilt
-
-# Pixel Release Configuration
-ifeq ($(RELEASE_PIXEL_2021_ENABLED),true)
-PRODUCT_PACKAGES += \
-    DevicePersonalizationPrebuiltPixel2021-aiai_20240329.00_RC16
-else ifeq ($(RELEASE_PIXEL_2022_ENABLED),true)
-PRODUCT_PACKAGES += \
-    DevicePersonalizationPrebuiltPixel2022-aiai_20240329.00_RC16
-else ifeq ($(RELEASE_PIXEL_2023_ENABLED),true)
-PRODUCT_PACKAGES += \
-    DevicePersonalizationPrebuiltPixel2023-aiai_20240329.00_RC16
-else ifeq ($(RELEASE_PIXEL_2024_ENABLED),true)
-PRODUCT_PACKAGES += \
-    DevicePersonalizationPrebuiltPixel2024-aiai_20240329.00_RC16
-else
-# Fallback to the latest AiAi available
-PRODUCT_PACKAGES += \
-    DevicePersonalizationPrebuiltPixel2024-aiai_20240329.00_RC16
-endif
 
 # Safety Information
 #PRODUCT_PACKAGES += \
@@ -173,4 +155,3 @@ endif
 $(call inherit-product, vendor/gms/product/blobs/product_blobs.mk)
 $(call inherit-product, vendor/gms/system/blobs/system_blobs.mk)
 $(call inherit-product, vendor/gms/system_ext/blobs/system-ext_blobs.mk)
-

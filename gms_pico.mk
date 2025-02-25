@@ -25,18 +25,18 @@ endif
 
 # product/app
 PRODUCT_PACKAGES += \
-    CalculatorGooglePrebuilt_85005407 \
+    CalculatorGooglePrebuilt \
     Chrome \
     Chrome-Stub \
     GoogleContacts \
     GoogleTTS \
     LatinIMEGooglePrebuilt \
     LocationHistoryPrebuilt \
-    MarkupGoogle_v2 \
+    MarkupGoogle \
     PixelThemesStub \
     PixelThemesStub2022_and_newer \
-    PrebuiltDeskClockGoogle_76004981 \
-    SoundPickerPrebuilt_31000232 \
+    PrebuiltDeskClockGoogle \
+    SoundPickerPrebuilt \
     TrichromeLibrary \
     TrichromeLibrary-Stub \
     WebViewGoogle \
@@ -45,16 +45,16 @@ PRODUCT_PACKAGES += \
 
 # product/priv-app
 PRODUCT_PACKAGES += \
-    AICorePrebuilt-aicore_20240509.01_RC02 \
+    AICorePrebuilt \
     AndroidAutoStubPrebuilt \
     BetterBugStub \
     ConfigUpdater \
     CreativeAssistant \
-    DeviceIntelligenceNetworkPrebuilt-U.32_V.7_playstore_astrea_20240725.00_RC01 \
+    DeviceIntelligenceNetworkPrebuilt \
     DevicePersonalizationPrebuiltPixel2020 \
     GoogleDialer \
     GoogleOneTimeInitializer \
-    GoogleRestorePrebuilt-v603273 \
+    GoogleRestorePrebuilt \
     KidsSupervisionStub \
     MaestroPrebuilt \
     OdadPrebuilt \
@@ -68,19 +68,19 @@ PRODUCT_PACKAGES += \
 # product/priv-app
 ifneq ($(filter sailfish marlin walleye taimen blueline crosshatch sargo bonito flame coral sunfish bramble redfin barbet oriole raven bluejay panther cheetah lynx tangorpro felix shiba husky akita tokay caiman komodo comet frankel blazer mustang, $(LINEAGE_BUILD)),)
 PRODUCT_PACKAGES += \
-    SCONE-v31427
+    SCONE
 endif
 
 ifneq ($(filter flame coral redfin oriole raven panther cheetah lynx felix shiba husky akita tokay caiman komodo frankel blazer mustang, $(LINEAGE_BUILD)),)
 PRODUCT_PACKAGES += \
-    DreamlinerDreamsPrebuilt_100894 \
-    DreamlinerPrebuilt_22000020 \
+    DreamlinerDreamsPrebuilt \
+    DreamlinerPrebuilt \
     DreamlinerUpdater
 endif
 
 ifneq ($(filter husky akita tokay caiman komodo frankel blazer mustang, $(LINEAGE_BUILD)),)
 PRODUCT_PACKAGES += \
-    HealthIntelligencePrebuilt-1762
+    HealthIntelligencePrebuilt
 endif
 
 # system/app
@@ -111,14 +111,14 @@ PRODUCT_PACKAGES += \
 # PrebuiltGmsCore
 PRODUCT_PACKAGES += \
     PrebuiltGmsCoreVic \
-    PrebuiltGmsCoreVic_AdsDynamite.uncompressed \
-    PrebuiltGmsCoreVic_CronetDynamite.uncompressed \
-    PrebuiltGmsCoreVic_DynamiteLoader.uncompressed \
-    PrebuiltGmsCoreVic_DynamiteModulesA.uncompressed  \
-    PrebuiltGmsCoreVic_DynamiteModulesC.uncompressed  \
-    PrebuiltGmsCoreVic_GoogleCertificates.uncompressed  \
-    PrebuiltGmsCoreVic_MapsDynamite.uncompressed  \
-    PrebuiltGmsCoreVic_MeasurementDynamite.uncompressed  \
+    PrebuiltGmsCoreVic_AdsDynamite \
+    PrebuiltGmsCoreVic_CronetDynamite \
+    PrebuiltGmsCoreVic_DynamiteLoader \
+    PrebuiltGmsCoreVic_DynamiteModulesA \
+    PrebuiltGmsCoreVic_DynamiteModulesC \
+    PrebuiltGmsCoreVic_GoogleCertificates \
+    PrebuiltGmsCoreVic_MapsDynamite \
+    PrebuiltGmsCoreVic_MeasurementDynamite \
     AndroidPlatformServices \
     MlkitBarcodeUIPrebuilt \
     VisionBarcodePrebuilt
@@ -130,4 +130,3 @@ PRODUCT_PACKAGES += \
 $(call inherit-product, vendor/gms/product/blobs/product_blobs.mk)
 $(call inherit-product, vendor/gms/system/blobs/system_blobs.mk)
 $(call inherit-product, vendor/gms/system_ext/blobs/system-ext_blobs.mk)
-

@@ -35,7 +35,7 @@ LOCAL_MULTILIB := both
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := PrebuiltGmsCoreVic_AdsDynamite.uncompressed
+LOCAL_MODULE := PrebuiltGmsCoreVic_AdsDynamite
 LOCAL_MODULE_TAGS := optional
 LOCAL_SRC_FILES := app_chimera/m/$(LOCAL_MODULE).apk
 LOCAL_CERTIFICATE := PRESIGNED
@@ -49,7 +49,7 @@ LOCAL_MULTILIB := both
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := PrebuiltGmsCoreVic_CronetDynamite.uncompressed
+LOCAL_MODULE := PrebuiltGmsCoreVic_CronetDynamite
 LOCAL_MODULE_TAGS := optional
 LOCAL_SRC_FILES := app_chimera/m/$(LOCAL_MODULE).apk
 LOCAL_CERTIFICATE := PRESIGNED
@@ -62,7 +62,7 @@ LOCAL_MULTILIB := both
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := PrebuiltGmsCoreVic_DynamiteLoader.uncompressed
+LOCAL_MODULE := PrebuiltGmsCoreVic_DynamiteLoader
 LOCAL_MODULE_TAGS := optional
 LOCAL_SRC_FILES := app_chimera/m/$(LOCAL_MODULE).apk
 LOCAL_CERTIFICATE := PRESIGNED
@@ -75,7 +75,7 @@ LOCAL_MULTILIB := both
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := PrebuiltGmsCoreVic_DynamiteModulesA.uncompressed
+LOCAL_MODULE := PrebuiltGmsCoreVic_DynamiteModulesA
 LOCAL_MODULE_TAGS := optional
 LOCAL_SRC_FILES := app_chimera/m/$(LOCAL_MODULE).apk
 LOCAL_CERTIFICATE := PRESIGNED
@@ -88,7 +88,7 @@ LOCAL_MULTILIB := both
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := PrebuiltGmsCoreVic_DynamiteModulesC.uncompressed
+LOCAL_MODULE := PrebuiltGmsCoreVic_DynamiteModulesC
 LOCAL_MODULE_TAGS := optional
 LOCAL_SRC_FILES := app_chimera/m/$(LOCAL_MODULE).apk
 LOCAL_CERTIFICATE := PRESIGNED
@@ -102,7 +102,7 @@ LOCAL_MULTILIB := both
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := PrebuiltGmsCoreVic_GoogleCertificates.uncompressed
+LOCAL_MODULE := PrebuiltGmsCoreVic_GoogleCertificates
 LOCAL_MODULE_TAGS := optional
 LOCAL_SRC_FILES := app_chimera/m/$(LOCAL_MODULE).apk
 LOCAL_CERTIFICATE := PRESIGNED
@@ -115,7 +115,7 @@ LOCAL_MULTILIB := both
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := PrebuiltGmsCoreVic_MapsDynamite.uncompressed
+LOCAL_MODULE := PrebuiltGmsCoreVic_MapsDynamite
 LOCAL_MODULE_TAGS := optional
 LOCAL_SRC_FILES := app_chimera/m/$(LOCAL_MODULE).apk
 LOCAL_CERTIFICATE := PRESIGNED
@@ -128,7 +128,7 @@ LOCAL_MULTILIB := both
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := PrebuiltGmsCoreVic_MeasurementDynamite.uncompressed
+LOCAL_MODULE := PrebuiltGmsCoreVic_MeasurementDynamite
 LOCAL_MODULE_TAGS := optional
 LOCAL_SRC_FILES := app_chimera/m/$(LOCAL_MODULE).apk
 LOCAL_CERTIFICATE := PRESIGNED
