@@ -86,6 +86,7 @@ PRODUCT_PACKAGES += \
     ConfigUpdater \
     CreativeAssistant \
     DeviceIntelligenceNetworkPrebuilt \
+    DevicePersonalizationPrebuiltPixel \
     FilesPrebuilt \
     GoogleDialer \
     GoogleOneTimeInitializer \
@@ -159,37 +160,6 @@ PRODUCT_PACKAGES += \
     AndroidPlatformServices \
     MlkitBarcodeUIPrebuilt \
     VisionBarcodePrebuilt
-
-# Pixel Release Configuration
-ifneq ($(filter raven oriole bluejay, $(LINEAGE_BUILD)),)
-PRODUCT_PACKAGES += \
-    DevicePersonalizationPrebuiltPixel2021-aiai_20240329.00_RC16
-else ifeq ($(RELEASE_PIXEL_2021_ENABLED),true)
-PRODUCT_PACKAGES += \
-    DevicePersonalizationPrebuiltPixel2021-aiai_20240329.00_RC16
-else ifneq ($(filter panther cheetah lynx felix, $(LINEAGE_BUILD)),)
-PRODUCT_PACKAGES += \
-    DevicePersonalizationPrebuiltPixel2022-aiai_20240329.00_RC16
-else ifeq ($(RELEASE_PIXEL_2022_ENABLED),true)
-PRODUCT_PACKAGES += \
-    DevicePersonalizationPrebuiltPixel2022-aiai_20240329.00_RC16
-else ifneq ($(filter shiba husky akita, $(LINEAGE_BUILD)),)
-PRODUCT_PACKAGES += \
-    DevicePersonalizationPrebuiltPixel2023-aiai_20240329.00_RC16
-else ifeq ($(RELEASE_PIXEL_2023_ENABLED),true)
-PRODUCT_PACKAGES += \
-    DevicePersonalizationPrebuiltPixel2023-aiai_20240329.00_RC16
-else ifneq ($(filter tokay komodo caiman comet frankel blazer mustang, $(LINEAGE_BUILD)),)
-PRODUCT_PACKAGES += \
-    DevicePersonalizationPrebuiltPixel2024-aiai_20240329.00_RC16
-else ifeq ($(RELEASE_PIXEL_2024_ENABLED),true)
-PRODUCT_PACKAGES += \
-    DevicePersonalizationPrebuiltPixel2024-aiai_20240329.00_RC16
-else
-# Fallback to the latest AiAi available
-PRODUCT_PACKAGES += \
-    DevicePersonalizationPrebuiltPixel2020
-endif
 
 # Safety Information
 #PRODUCT_PACKAGES += \

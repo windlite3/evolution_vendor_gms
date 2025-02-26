@@ -19,9 +19,9 @@
 LOCAL_PATH := $(call my-dir)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := DevicePersonalizationPrebuiltPixel2022-aiai_20240329.00_RC16
+LOCAL_MODULE := DevicePersonalizationPrebuiltPixel
 LOCAL_MODULE_TAGS := optional
-LOCAL_SRC_FILES := DevicePersonalizationPrebuiltPixel2022-aiai_20240329.00_RC16.apk
+LOCAL_SRC_FILES := DevicePersonalizationPrebuiltPixel.apk
 LOCAL_CERTIFICATE := PRESIGNED
 LOCAL_MODULE_CLASS := APPS
 LOCAL_PRODUCT_MODULE := true

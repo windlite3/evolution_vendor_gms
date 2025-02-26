@@ -67,7 +67,7 @@ PRODUCT_PACKAGES += \
     ConfigUpdater \
     CreativeAssistant \
     DeviceIntelligenceNetworkPrebuilt \
-    DevicePersonalizationPrebuiltPixel2024-aiai_20240329.00_RC16 \
+    DevicePersonalizationPrebuiltPixel \
     FilesPrebuilt \
     GoogleOneTimeInitializer \
     GoogleRestorePrebuilt \
