@@ -1,5 +1,6 @@
 #
-# Copyright (C) 2023 Raphielscape LLC
+# Copyright (C) 2018-2019 The Google Pixel3ROM Project
+# Copyright (C) 2024 The hentaiOS Project and its Proprietors
 #
 # Licensed under the Apache License, Version 2.0 (the License);
 # you may not use this file except in compliance with the License.
@@ -18,13 +19,13 @@
 LOCAL_PATH := $(call my-dir)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := AiWallpapers
+LOCAL_MODULE := Maps
 LOCAL_MODULE_TAGS := optional
-LOCAL_SRC_FILES := AiWallpapers.apk
+LOCAL_SRC_FILES := Maps.apk
 LOCAL_CERTIFICATE := PRESIGNED
-LOCAL_MODULE_CLASS := APPS
 LOCAL_PRODUCT_MODULE := true
-LOCAL_PRIVILEGED_MODULE := true
-LOCAL_OPTIONAL_USES_LIBRARIES := org.apache.http.legacy
+LOCAL_MODULE_CLASS := APPS
+LOCAL_OPTIONAL_USES_LIBRARIES := org.apache.http.legacy android.ext.adservices androidx.window.extensions androidx.window.sidecar
 LOCAL_MODULE_SUFFIX := $(COMMON_ANDROID_PACKAGE_SUFFIX)
 include $(BUILD_PREBUILT)
+

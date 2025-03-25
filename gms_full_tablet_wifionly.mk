@@ -41,7 +41,6 @@ PRODUCT_PACKAGES += \
     PixelThemesStub \
     PixelThemesStub2022_and_newer \
     PixelWallpapers2024 \
-    PrebuiltDeskClockGoogle \
     PrebuiltGoogleAdservicesTvp \
     PrebuiltGoogleTelemetryTvp \
     SoundAmplifierPrebuilt \
@@ -50,6 +49,7 @@ PRODUCT_PACKAGES += \
     TrichromeLibrary \
     TrichromeLibrary-Stub \
     VoiceAccessPrebuilt \
+    WallpaperAIPrebuilt \
     WallpaperEmojiPrebuilt \
     WebViewGoogle \
     WebViewGoogle-Stub \
@@ -59,7 +59,6 @@ PRODUCT_PACKAGES += \
 # product/priv-app
 PRODUCT_PACKAGES += \
     AICorePrebuilt \
-    AiWallpapers \
     AmbientStreaming \
     BetterBugStub \
     CarrierLocation \
@@ -68,6 +67,7 @@ PRODUCT_PACKAGES += \
     CreativeAssistant \
     DeviceIntelligenceNetworkPrebuilt \
     DevicePersonalizationPrebuiltPixel \
+    FamilySpacePrebuilt \
     FilesPrebuilt \
     GoogleOneTimeInitializer \
     GoogleRestorePrebuilt \
@@ -80,7 +80,9 @@ PRODUCT_PACKAGES += \
     PixelLiveWallpaperPrebuilt \
     PixelSupportPrebuilt \
     PrebuiltBugle \
+    PrebuiltDeskClockGoogle \
     RecorderPrebuilt \
+    RelationshipsPrebuilt \
     SafetyHubSuwPrebuilt \
     ScribePrebuilt \
     SearchSelectorPrebuilt \
@@ -146,6 +148,7 @@ PRODUCT_PACKAGES += \
     PrebuiltGmsCoreVic_MeasurementDynamite \
     AndroidPlatformServices \
     MlkitBarcodeUIPrebuilt \
+    TfliteDynamitePrebuilt \
     VisionBarcodePrebuilt
 
 # Safety Information

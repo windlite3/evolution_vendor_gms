@@ -1,6 +1,5 @@
 #
-# Copyright (C) 2018-2019 The Google Pixel3ROM Project
-# Copyright (C) 2024 The hentaiOS Project and its Proprietors
+# Copyright (C) 2023 Raphielscape LLC.
 #
 # Licensed under the Apache License, Version 2.0 (the License);
 # you may not use this file except in compliance with the License.
@@ -19,14 +18,12 @@
 LOCAL_PATH := $(call my-dir)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := PrebuiltDeskClockGoogle
+LOCAL_MODULE := WallpaperAIPrebuilt
 LOCAL_MODULE_TAGS := optional
-LOCAL_SRC_FILES := PrebuiltDeskClockGoogle.apk
+LOCAL_SRC_FILES := WallpaperAIPrebuilt.apk
 LOCAL_CERTIFICATE := PRESIGNED
-LOCAL_PRODUCT_MODULE := true
-LOCAL_OVERRIDES_PACKAGES := DeskClock
 LOCAL_MODULE_CLASS := APPS
-LOCAL_OPTIONAL_USES_LIBRARIES := org.apache.http.legacy androidx.window.extensions androidx.window.sidecar
+LOCAL_PRODUCT_MODULE := true
+LOCAL_OPTIONAL_USES_LIBRARIES := org.apache.http.legacy
 LOCAL_MODULE_SUFFIX := $(COMMON_ANDROID_PACKAGE_SUFFIX)
 include $(BUILD_PREBUILT)
-

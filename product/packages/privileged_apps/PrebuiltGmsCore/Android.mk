@@ -28,7 +28,7 @@ LOCAL_PRODUCT_MODULE := true
 LOCAL_PRIVILEGED_MODULE := true
 LOCAL_OVERRIDES_PACKAGES := StatementService
 LOCAL_MODULE_RELATIVE_PATH := PrebuiltGmsCore
-LOCAL_OPTIONAL_USES_LIBRARIES := org.apache.http.legacy android.ext.adservices com.android.media.remotedisplay com.android.location.provider org.carconnectivity.android.digitalkey.rangingintent org.carconnectivity.android.digitalkey.secureelement org.carconnectivity.android.digitalkey.timesync samsung.uwb androidx.window.extensions androidx.window.sidecar com.google.android.wearable
+LOCAL_OPTIONAL_USES_LIBRARIES := org.apache.http.legacy android.ext.adservices com.android.media.remotedisplay com.android.location.provider org.carconnectivity.android.digitalkey.rangingintent org.carconnectivity.android.digitalkey.secureelement org.carconnectivity.android.digitalkey.timesync samsung.uwb wear-sdk androidx.window.extensions androidx.window.sidecar com.google.android.wearable
 LOCAL_MODULE_SUFFIX := $(COMMON_ANDROID_PACKAGE_SUFFIX)
 LOCAL_NO_STANDARD_LIBRARIES := true
 LOCAL_MULTILIB := both
@@ -164,6 +164,19 @@ LOCAL_PRIVILEGED_MODULE := true
 LOCAL_MODULE_RELATIVE_PATH := PrebuiltGmsCore/m/optional
 LOCAL_NO_STANDARD_LIBRARIES := true
 LOCAL_OPTIONAL_USES_LIBRARIES := androidx.window.extensions androidx.window.sidecar
+include $(BUILD_PREBUILT)
+
+include $(CLEAR_VARS)
+LOCAL_MODULE := TfliteDynamitePrebuilt
+LOCAL_MODULE_TAGS := optional
+LOCAL_SRC_FILES := m/optional/$(LOCAL_MODULE).apk
+LOCAL_CERTIFICATE := PRESIGNED
+LOCAL_MODULE_CLASS := APPS
+LOCAL_PRODUCT_MODULE := true
+LOCAL_PRIVILEGED_MODULE := true
+LOCAL_MODULE_RELATIVE_PATH := PrebuiltGmsCore/m/optional
+LOCAL_NO_STANDARD_LIBRARIES := true
+#LOCAL_OPTIONAL_USES_LIBRARIES := androidx.window.extensions androidx.window.sidecar
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)

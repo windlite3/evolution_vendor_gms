@@ -36,10 +36,10 @@ PRODUCT_PACKAGES += \
     MarkupGoogle \
     PixelThemesStub \
     PixelThemesStub2022_and_newer \
-    PrebuiltDeskClockGoogle \
     SoundPickerPrebuilt \
     TrichromeLibrary \
     TrichromeLibrary-Stub \
+    WallpaperAIPrebuilt \
     WallpaperEmojiPrebuilt \
     WebViewGoogle \
     WebViewGoogle-Stub \
@@ -48,7 +48,6 @@ PRODUCT_PACKAGES += \
 # product/priv-app
 PRODUCT_PACKAGES += \
     AICorePrebuilt \
-    AiWallpapers \
     AndroidAutoStubPrebuilt \
     BetterBugStub \
     CarrierLocation \
@@ -66,6 +65,7 @@ PRODUCT_PACKAGES += \
     PartnerSetupPrebuilt \
     Phonesky \
     PrebuiltBugle \
+    PrebuiltDeskClockGoogle \
     SettingsIntelligenceGooglePrebuilt \
     SetupWizardPrebuilt \
     TurboPrebuilt \
@@ -128,6 +128,7 @@ PRODUCT_PACKAGES += \
     PrebuiltGmsCoreVic_MeasurementDynamite \
     AndroidPlatformServices \
     MlkitBarcodeUIPrebuilt \
+    TfliteDynamitePrebuilt \
     VisionBarcodePrebuilt
 
 # Safety Information

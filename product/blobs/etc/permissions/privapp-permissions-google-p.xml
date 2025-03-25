@@ -24,6 +24,7 @@ It allows additional grants on top of privapp-permissions-platform.xml
 
     <privapp-permissions package="com.google.android.deskclock">
       <permission name="android.permission.START_FOREGROUND_SERVICES_FROM_BACKGROUND"/>
+      <permission name="android.permission.CONTROL_DISPLAY_COLOR_TRANSFORMS"/>
     </privapp-permissions>
 
     <privapp-permissions package="com.android.angle">
@@ -194,6 +195,7 @@ It allows additional grants on top of privapp-permissions-platform.xml
         <permission name="com.google.android.apps.stargate.permission.END_NON_EMERGENCY_INTENTS"/>
         <permission name="com.google.android.apps.stargate.endpointservice.ACCESS_ENDPOINT_SERVICE"/>
         <permission name="com.google.android.permission.USE_GRIL"/>
+        <permission name="com.google.android.rilextension.permission.REPORT_RIL_ISSUE"/>
     </privapp-permissions>
 
     <privapp-permissions package="com.google.android.apps.wearables.maestro.companion">
@@ -873,6 +875,10 @@ It allows additional grants on top of privapp-permissions-platform.xml
         <permission name="android.permission.READ_PRIVILEGED_PHONE_STATE"/>
         <!-- Used to generate bugreport -->
         <permission name="android.permission.DUMP"/>
+        <!-- Used to allow skipping the bugreport consent displayed by the API, to use our own consent -->
+        <permission name="android.permission.CAPTURE_CONSENTLESS_BUGREPORT_DELEGATED_CONSENT" />
+        <!-- Used to access the Boost Data PSA service -->
+        <permission name="com.google.android.pixel.support.PERMISSION_ACCESS_BOOST_DATA_PSA_SERVICE" />
     </privapp-permissions>
 
     <privapp-permissions package="com.google.android.apps.nest.dockmanager.app">

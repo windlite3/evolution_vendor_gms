@@ -35,7 +35,6 @@ PRODUCT_PACKAGES += \
     MarkupGoogle \
     PixelThemesStub \
     PixelThemesStub2022_and_newer \
-    PrebuiltDeskClockGoogle \
     SoundPickerPrebuilt \
     TrichromeLibrary \
     TrichromeLibrary-Stub \
@@ -60,6 +59,7 @@ PRODUCT_PACKAGES += \
     OdadPrebuilt \
     PartnerSetupPrebuilt \
     Phonesky \
+    PrebuiltDeskClockGoogle \
     SettingsIntelligenceGooglePrebuilt \
     SetupWizardPrebuilt \
     TurboPrebuilt \
@@ -121,6 +121,7 @@ PRODUCT_PACKAGES += \
     PrebuiltGmsCoreVic_MeasurementDynamite \
     AndroidPlatformServices \
     MlkitBarcodeUIPrebuilt \
+    TfliteDynamitePrebuilt \
     VisionBarcodePrebuilt
 
 # Safety Information
