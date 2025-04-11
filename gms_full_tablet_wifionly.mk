@@ -102,7 +102,7 @@ endif
 
 # system/app
 PRODUCT_PACKAGES += \
-    CaptivePortalLoginGoogle \
+#    CaptivePortalLoginGoogle \
     GoogleExtShared \
     GooglePrintRecommendationService
 
