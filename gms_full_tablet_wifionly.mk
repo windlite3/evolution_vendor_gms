@@ -132,7 +132,7 @@ PRODUCT_PACKAGES += \
 # system_ext/priv-app
 ifneq ($(filter sailfish marlin walleye taimen blueline crosshatch sargo bonito flame coral sunfish bramble redfin barbet oriole raven bluejay panther cheetah lynx tangorpro felix shiba husky akita tokay caiman komodo comet frankel blazer mustang, $(LINEAGE_BUILD)),)
 PRODUCT_PACKAGES += \
-    DeviceConnectivityServicePrebuilt_24.02.00
+    DeviceConnectivityServicePrebuilt_25.01.00
 endif
 
 # PrebuiltGmsCore
