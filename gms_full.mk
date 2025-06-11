@@ -142,6 +142,7 @@ PRODUCT_PACKAGES += \
     AvatarPickerGoogle \
     GoogleFeedback \
     GoogleServicesFramework \
+    MagicPortraitWallpapers \
     NexusLauncherRelease \
     SetupWizardPixelPrebuilt \
     QuickAccessWallet \
