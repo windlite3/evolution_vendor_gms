@@ -271,6 +271,14 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
+    name: "pixel_experience_2025_midyear",
+    product_specific: true,
+    sub_dir: "sysconfig",
+    src: "pixel_experience_2025_midyear.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
     name: "preinstalled-packages-product-pixel-2017-and-newer",
     product_specific: true,
     sub_dir: "sysconfig",
@@ -307,6 +315,14 @@ prebuilt_etc {
     product_specific: true,
     sub_dir: "sysconfig",
     src: "preinstalled-packages-product-pixel-2023-and-newer.xml",
+    filename_from_src: true,
+}
+
+prebuilt_etc {
+    name: "preinstalled-packages-product-pixel-2024-and-newer",
+    product_specific: true,
+    sub_dir: "sysconfig",
+    src: "preinstalled-packages-product-pixel-2024-and-newer.xml",
     filename_from_src: true,
 }
 

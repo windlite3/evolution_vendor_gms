@@ -34,6 +34,7 @@ PRODUCT_PACKAGES += \
     com.android.sdm.plugins.diagmon \
     com.customermobile.preload.vzw \
     com.google.android.apps.dreamliner \
+    com.google.android.apps.pixel.familyspace \
     com.google.android.apps.setupwizard.searchselector \
     com.google.android.apps.stargate \
     com.google.android.apps.stargate.support \
@@ -76,9 +77,10 @@ PRODUCT_PACKAGES += \
     preinstalled-packages-product-pixel-2018-and-newer \
     preinstalled-packages-product-pixel-2019-and-newer \
     preinstalled-packages-product-pixel-2022-and-newer \
-    preinstalled-packages-product-pixel-2023-and-newer
+    preinstalled-packages-product-pixel-2023-and-newer \
+    preinstalled-packages-product-pixel-2024-and-newer
 
-ifneq ($(filter blueline crosshatch sargo bonito flame coral sunfish bramble redfin barbet oriole raven bluejay panther cheetah lynx tangorpro felix shiba husky akita tokay caiman komodo comet, $(LINEAGE_BUILD)),)
+ifneq ($(filter blueline crosshatch sargo bonito flame coral sunfish bramble redfin barbet oriole raven bluejay panther cheetah lynx tangorpro felix shiba husky akita tokay caiman komodo comet tegu, $(LINEAGE_BUILD)),)
 PRODUCT_PACKAGES += \
     GoogleCamera_6gb_or_more_ram \
     adaptivecharging \
@@ -113,6 +115,17 @@ PRODUCT_PACKAGES += \
     pixel_experience_2023_midyear \
     pixel_experience_2024 \
     pixel_experience_2024_midyear \
+    quick_tap
+else ifeq ($(RELEASE_PIXEL_2025_ENABLED),true)
+PRODUCT_PACKAGES += \
+    pixel_experience_2021 \
+    pixel_experience_2022 \
+    pixel_experience_2022_midyear \
+    pixel_experience_2023 \
+    pixel_experience_2023_midyear \
+    pixel_experience_2024 \
+    pixel_experience_2024_midyear \
+    pixel_experience_2025_midyear \
     quick_tap
 endif
 
